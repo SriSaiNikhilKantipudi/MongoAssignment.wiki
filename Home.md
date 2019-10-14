@@ -9,6 +9,34 @@
 **Class Id: 9, Sri Sai Nikhil Kantipudi (16292907) Done - Mongo DB, Video**
 
 --------------------------------------------------------------------------------
+                                  INTRODUCTION
+
+
+
+Performing crud operations using
+->Id
+
+->First name
+ 
+->Last name
+
+->Date of birth
+
+->Email
+
+->address
+
+
+Creating the customer details, updating, deleting customer details. Details can be saved in mongo DB.
+Technologies used
+->Web storms
+
+->Angular
+
+->ExpressJs
+
+->Mongo DB
+
 
 **1. Customer Create Option**
 
