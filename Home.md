@@ -56,4 +56,21 @@ Technologies used
 **5. Database Collection in Mongo DB**
 ![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/e.PNG)
 
-**6.Creating customer details code
+**6.Creating customer details code**
+![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/1.PNG)
+
+**7.Type script for creating customer details**
+![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/2.PNG)
+
+**8. Customer details display code**
+![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/3.PNG)
+
+**9. Type script for displaying customer details**
+![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/4.PNG)
+
+**10. Editing customer details**
+![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/5.PNG)
+
+
+
+
