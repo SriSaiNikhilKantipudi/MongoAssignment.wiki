@@ -10,18 +10,18 @@
 
 --------------------------------------------------------------------------------
 
-1. Customer Create Option
+**1. Customer Create Option**
 ![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/a.PNG)
 
 
-2. Customer 
+**2. Customer Details**
 ![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/b.PNG)
 
-3.
+**3. Customer Edit Option**
 ![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/c.PNG)
 
-4.
+**4. Total Customers**
 ![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/d.PNG)
 
-5.
+**5. Database Collection in Mongo DB**
 ![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/e.PNG)
