@@ -55,3 +55,5 @@ Technologies used
 
 **5. Database Collection in Mongo DB**
 ![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/e.PNG)
+
+**6.Creating customer details code
