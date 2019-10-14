@@ -10,4 +10,18 @@
 
 --------------------------------------------------------------------------------
 
-1. 
+1.
+![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/a.PNG)
+
+
+2.
+![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/b.PNG)
+
+3.
+![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/c.PNG)
+
+4.
+![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/d.PNG)
+
+5.
+![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/e.PNG)
