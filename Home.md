@@ -11,10 +11,12 @@
 --------------------------------------------------------------------------------
 
 **1. Customer Create Option**
+
 ![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/a.PNG)
 
 
 **2. Customer Details**
+
 ![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/b.PNG)
 
 **3. Customer Edit Option**
