@@ -10,11 +10,11 @@
 
 --------------------------------------------------------------------------------
 
-1.
+1. Customer Create Option
 ![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/a.PNG)
 
 
-2.
+2. Customer 
 ![](https://github.com/SriSaiNikhilKantipudi/MongoAssignment/blob/master/b.PNG)
 
 3.
